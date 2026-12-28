@@ -10,6 +10,8 @@ overrides:
   'esbuild@^0.25': '^0.28.1'
   'glob@^13': '^14.0.3'
   'minimatch@^10': '^11.0.3'
+  'pacote@^21>@npmcli/run-script@^10': '^11.0.1'
+  'pacote@^21>tar@^7': '^8.2.1'
 
 minimumReleaseAge: 4320 # 3 days
 minimumReleaseAgeExclude:
